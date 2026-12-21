@@ -82,8 +82,7 @@ Las tablas completas están en la carpeta [`resultados/`](resultados/).
 │   └── resumen_marchena.txt
 
 └── campina.qgz
-└── datos/
-    └── README_datos.md
+└── README_datos.md
 ```
 
 Para abrir el proyecto de QGIS, descarga los datos según `datos/README_datos.md` y respeta esta estructura de carpetas (el proyecto usa rutas relativas).
