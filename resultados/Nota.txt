@@ -1,2 +1,0 @@
-Los datos originales del SIGPAC y DERA pesan mucho (GitHub rechaza archivos de más de 100 MB). Se pueden descargar de las fuentes oficiales. En README_datos.md explica de dónde se descargan: servicio ATOM del FEGA o SIGPAC Downloader, municipio 41060, y el WFS de DERA.
-
