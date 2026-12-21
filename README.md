@@ -12,8 +12,6 @@ Describir cómo se distribuye el suelo agrario en la Campiña sevillana a partir
 
 Preguntas de esta primera fase:
 
-
-
 - ¿Qué superficie ocupa cada uso del suelo en el término de Marchena?
 - ¿Qué peso tiene Marchena dentro de su comarca agraria?
 
@@ -31,7 +29,7 @@ Preguntas de esta primera fase:
 | Términos municipales y comarcas agrarias | DERA – Instituto de Estadística y Cartografía de Andalucía (IECA) | Servicio WFS `DERA_g13_limites_administrativos` |
 | Ortofotografía PNOA | Instituto Geográfico Nacional (IGN) | Servicio WMS `https://www.ign.es/wms-inspire/pnoa-ma` |
 
-Los datos originales no se incluyen en el repositorio por su tamaño. En [`datos/README_datos.md`](datos/README_datos.md) se explica cómo descargarlos. Todos son datos abiertos; al reutilizarlos hay que citar la fuente según las condiciones de cada organismo (SIGPAC y PNOA se publican con licencia CC BY 4.0).
+Los datos originales no se incluyen en el repositorio por su tamaño. En [`README_datos.md`](README_datos.md) se explica cómo descargarlos. Todos son datos abiertos; al reutilizarlos hay que citar la fuente según las condiciones de cada organismo (SIGPAC y PNOA se publican con licencia CC BY 4.0).
 
 **Sistema de referencia:** ETRS89 / UTM zona 30N (EPSG:25830).
 
@@ -40,15 +38,15 @@ Los datos originales no se incluyen en el repositorio por su tamaño. En [`datos
 1. **Preparación del proyecto** en QGIS 3.44 LTR con SRC EPSG:25830.
 2. **Límites administrativos:** carga de términos municipales y comarcas agrarias desde el servicio WFS de DERA (versión 1.0.0) y selección de la comarca agraria de La Campiña.
 3. **Recintos SIGPAC:** descarga de los recintos de Marchena (campaña 2026) y clasificación por el campo `uso_sigpac`.
-4. **Agrupación de usos** en cinco categorías para facilitar la lectura:
+4. **Agrupación de usos** en cinco categorías para facilitar la lectura (expresión completa en [`resultados/clasificacion_suelos.txt`](resultados/clasificacion_suelos.txt)):
 
    | Categoría | Códigos SIGPAC |
    |---|---|
-   | Olivar | OV, OF, OC |
-   | Herbáceos (tierra arable) | TA, TH |
-   | Otros leñosos | OP, FS, FY, VI, CI |
-   | Pastos y forestal | PS, PR, PA, FO |
-   | No agrario | CA, ED, ZU, IM, AG y resto |
+   | Olivar (con o sin otros cultivos) | OV, OF, OC, FL, VO |
+   | Tierra arable e invernaderos | TA, TH, IV |
+   | Frutales, viñedos y otros cultivos | OP, FS, FY, VI, CI, CF, CS, CV, FF, FV, VF |
+   | Elementos naturales o paisajísticos | PS, PR, PA, FO, AG, EP, MT |
+   | No agrario | CA, ED, ZU, IM y resto |
 
 5. **Cálculo de superficies:** área de cada recinto en hectáreas (`$area / 10000`) y suma por uso con *Estadísticas por categorías*.
 6. **Porcentajes:** peso de cada uso sobre el total del término (`"sum" / sum("sum") * 100`), y peso de Marchena sobre la superficie de la comarca agraria.
@@ -57,35 +55,38 @@ Los datos originales no se incluyen en el repositorio por su tamaño. En [`datos
 ## Resultados
 
 | Uso del suelo | Superficie (ha) | % del término |
-|---|---|---|
-| Tierra arable | _completar desde `resultados/usos_marchena.csv`_ | 55,3 % |
-| Olivar | _completar desde `resultados/usos_marchena.csv`_ | 36 % |
-| Otros usos (otros cultivos, espacios naturales, zonas urbanas) | _completar_ | 9 % |
-| **Total** | **~37.900** | **100 %** |
+|---|---:|---:|
+| Tierra arable e invernaderos | 20.958 | 55,3 % |
+| Olivar (con o sin otros cultivos) | 13.634 | 36,0 % |
+| No agrario (caminos, zonas urbanas, improductivo) | 2.039 | 5,4 % |
+| Elementos naturales o paisajísticos | 733 | 1,9 % |
+| Frutales, viñedos y otros cultivos | 508 | 1,3 % |
+| **Total (recintos SIGPAC)** | **37.872** | **100 %** |
+
+El total de los recintos SIGPAC (37.872 ha) difiere menos de un 0,1 % de la superficie del término municipal según DERA (37.904 ha).
 
 - Tierra arable y olivar suman cerca del **91 %** del término municipal de Marchena.
 - Marchena supone en torno al **7 %** de la superficie de la comarca agraria de La Campiña.
 
-Las tablas completas están en la carpeta [`resultados/`](resultados/).
+Las tablas completas están en la carpeta [`resultados/`](resultados/): `estadisticas_usos_del_suelo_marchena.csv` contiene los 24.298 recintos SIGPAC de Marchena con su uso y superficie en hectáreas.
 
 ## Estructura del repositorio
 
 ```
 ├── README.md
+├── README_datos.md
+├── campina.qgz
 ├── salidas/
 │   ├── Usos_del_suelo_Marchena_2026.png
 │   └── Usos_del_suelo_Marchena_2026.pdf
-├── resultados/
-│   ├── comarcas_agrarias.csv
-|   ├── estadisticas_marchena.csv
-|   ├── clasificacion_suelos.txt
-│   └── resumen_marchena.txt
-
-└── campina.qgz
-└── README_datos.md
+└── resultados/
+    ├── estadisticas_usos_del_suelo_marchena.csv
+    ├── comarcas_agrarias.csv
+    ├── resumen_marchena.csv
+    └── clasificacion_suelos.txt
 ```
 
-Para abrir el proyecto de QGIS, descarga los datos según `datos/README_datos.md` y respeta esta estructura de carpetas (el proyecto usa rutas relativas).
+Para abrir el proyecto de QGIS, descarga los datos según [`README_datos.md`](README_datos.md) y respeta esta estructura de carpetas (el proyecto usa rutas relativas).
 
 ## Próximos pasos
 
@@ -100,4 +101,4 @@ Para abrir el proyecto de QGIS, descarga los datos según `datos/README_datos.md
 
 ## Autor
 
-**Saúl** · [LinkedIn](www.linkedin.com/in/saul-romero-1342263b5) · diciembre de 2026
+**Saúl** · [LinkedIn](https://www.linkedin.com/in/saul-romero-1342263b5) · diciembre de 2026
