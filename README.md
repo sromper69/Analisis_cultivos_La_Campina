@@ -82,7 +82,7 @@ Las tablas completas están en la carpeta [`resultados/`](resultados/): `estadis
 └── resultados/
     ├── estadisticas_usos_del_suelo_marchena.csv
     ├── comarcas_agrarias.csv
-    ├── resumen_marchena.csv
+    ├── resumen_marchena.txt
     └── clasificacion_suelos.txt
 ```
 
