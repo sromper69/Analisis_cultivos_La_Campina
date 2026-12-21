@@ -1,0 +1,4 @@
+indicador,valor,unidad
+superficie_marchena,37904,ha
+superficie_comarca_la_campiña,539374,ha
+porcentaje_marchena_en_comarca,7,%

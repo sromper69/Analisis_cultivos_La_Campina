@@ -1,0 +1,10 @@
+
+Código implementado para la clasificación de las categorías SIGPAC (usos del suelo):
+
+CASE
+  WHEN "uso_sigpac" IN ('OV','OF','OC','FL','VO') THEN 'Olivar (con/sin otros cultivos)'
+  WHEN "uso_sigpac" IN ('TA','TH','IV') THEN 'Tierra arable e Invernaderos)'
+  WHEN "uso_sigpac" IN ('OP','FS','FY','VI','CI','CF','CS','CV','FF','FV','VF') THEN 'Frutales, viñedos y otros cultivos'
+  WHEN "uso_sigpac" IN ('PS','PR','PA','FO','AG','EP','MT') THEN 'Elementos naturales o paisajísticos'
+  ELSE 'No agrario'
+END
