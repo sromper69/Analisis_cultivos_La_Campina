@@ -14,6 +14,7 @@ Preguntas de esta primera fase:
 
 - ¿Qué superficie ocupa cada uso del suelo en el término de Marchena?
 - ¿Qué peso tiene Marchena dentro de su comarca agraria?
+- ¿Qué nos indica el NDVI sobre los distintos usos del suelo en primavera? ¿Y en verano?
 
 ## Zona de estudio
 
@@ -28,6 +29,7 @@ Preguntas de esta primera fase:
 | Recintos SIGPAC 2026 (usos del suelo agrario) | FEGA – Ministerio de Agricultura, Pesca y Alimentación | Servicio ATOM de descarga por municipio / complemento *SIGPAC Downloader* de QGIS |
 | Términos municipales y comarcas agrarias | DERA – Instituto de Estadística y Cartografía de Andalucía (IECA) | Servicio WFS `DERA_g13_limites_administrativos` |
 | Ortofotografía PNOA | Instituto Geográfico Nacional (IGN) | Servicio WMS `https://www.ign.es/wms-inspire/pnoa-ma` |
+|  Sentinel‑2 L2A, bandas B04 (rojo) y B08 (infrarrojo cercano) fecha 5 de abril de 2026 | Copernicus Browser | Copernicus Browser[`https://browser.dataspace.copernicus.eu/?zoom=5&lat=50.16282&lng=20.78613&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers`] |
 
 Los datos originales no se incluyen en el repositorio por su tamaño. En [`README_datos.md`](README_datos.md) se explica cómo descargarlos. Todos son datos abiertos; al reutilizarlos hay que citar la fuente según las condiciones de cada organismo (SIGPAC y PNOA se publican con licencia CC BY 4.0).
 
