@@ -60,7 +60,7 @@ Los datos originales no se incluyen en el repositorio por su tamaño. En [`READM
 ### Usos del suelo (SIGPAC 2026)
 
 | Uso del suelo | Superficie (ha) | % del término |
-|---|---:|---:|---:|---:|---:|
+|---|---:|---:|
 | Tierra arable e invernaderos | 20.958 | 55,3 % |  
 | Olivar (con o sin otros cultivos) | 13.634 | 36,0 % |  
 | No agrario (caminos, zonas urbanas, improductivo) | 2.039 | 5,4 % |
