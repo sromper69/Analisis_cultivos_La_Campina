@@ -3,6 +3,7 @@
 Proyecto de análisis territorial de los usos del suelo agrario en la comarca agraria de **La Campiña** (Sevilla), con datos abiertos y software libre (QGIS). Esta primera fase se centra en el término municipal de **Marchena**.
 
 ![Mapa de usos del suelo de Marchena](salidas/Usos_del_suelo_Marchena_2026.png)
+
 ![Ndvi primavera](salidas/ndvi_marchena_primavera.png)
 ---
 
@@ -54,7 +55,7 @@ Los datos originales no se incluyen en el repositorio por su tamaño. En [`READM
 5. **Cálculo de superficies:** área de cada recinto en hectáreas (`$area / 10000`) y suma por uso con *Estadísticas por categorías*.
 6. **Porcentajes:** peso de cada uso sobre el total del término (`"sum" / sum("sum") * 100`), y peso de Marchena sobre la superficie de la comarca agraria.
 7. **Composición cartográfica:** mapa con leyenda, escala, norte y fuentes, exportado a PDF y PNG.
-8. **NDVI de Marchena**: Con las bandas B04 y B08 descargadas previamente se construye el NDVI. Posteriormente, se extrae el NDVI para el municipio de Marchena mediante [´calculadora ráster´]. Además, fue necesario realizar una **reproyección** a EPSG:25830 de algunas capas y **corrección de geometrías** del SIGPAC. Finalmente, se filtraron recintos de al menos 0,5 ha para calcular el NDVI ponderado por superficie por grupo de uso, así como la obtención de algunas estadísticas descriptivas.
+8. NDVI: cálculo del NDVI con la Calculadora ráster a partir de las bandas B04 y B08, recorte al término de Marchena (Cortar ráster por capa de máscara) y reproyección a EPSG:25830. Corrección de geometrías inválidas de los recintos SIGPAC y cálculo del NDVI medio de cada recinto con Estadísticas de zona. Se descartaron los recintos de menos de 0,5 ha y se calculó el NDVI de cada grupo ponderado por superficie (Σ NDVI·ha / Σ ha).
 
 ## Resultados
 ### Usos del suelo (SIGPAC 2026)
@@ -85,7 +86,7 @@ El total de los recintos SIGPAC (37.872 ha) difiere menos de un 0,1 % de la supe
 
 NDVI medio de cada grupo ponderado por la superficie de los recintos. Desviación típica entre recintos, sin ponderar. Solo se incluyen los recintos de al menos 0,5 ha con píxeles de NDVI.
 
-El **NDVI medio** de Tierra arables es parecido al de olivar entorno al 0,42. Sin embargo, la tierra arable presenta una mayor dispersión, esto es debido a que a principios de abril todavía hay cultivos que se encuentran sin cultivar, mientras que otros floren los primeros cereales. El cultivo del olivo tiene una menor dispersión porque se mantiene homogéneo (hoja perenne) todo el año sin dejar la floración de o tras especies en sus proximidades.
+El NDVI medio de la tierra arable es similar al del olivar, en torno a 0,42, pero su dispersión es el doble (0,24 frente a 0,12). Su mediana (0,29) queda muy por debajo de la media y la mitad central de los recintos va de 0,20 a 0,64: a principios de abril conviven parcelas de cereal en pleno crecimiento con otras aún sin sembrar para los cultivos de primavera. El olivar es más homogéneo (mediana 0,39), porque todas sus parcelas combinan olivo y tierra sin sembrar.
 
 También cabe destacar como el **NDVI medio** de las zonas naturales y de los cultivos con frutales superan el 0,5. Esto significa que estas zonas son más densas en vegetación y por ende, buena actividad fotosintética. En contra, las zonas no agrarias el **NDVI medio** se ubica en el 0,31, es decir, vegetación dispersa o escasa. Esto ultimo tiene sentido pues estamos hablando de edificaciones, caminos, carreteras...etc.
 
