@@ -57,20 +57,33 @@ Los datos originales no se incluyen en el repositorio por su tamaño. En [`READM
 8. **NDVI de Marchena**: Con las bandas B04 y B08 descargadas previamente se construye el NDVI. Posteriormente, se extrae el NDVI para el municipio de Marchena mediante [´calculadora ráster´]. Además, fue necesario realizar una **reproyección** a EPSG:25830 de algunas capas y **corrección de geometrías** del SIGPAC. Finalmente, se filtraron recintos de al menos 0,5 ha para calcular el NDVI ponderado por superficie por grupo de uso, así como la obtención de algunas estadísticas descriptivas.
 
 ## Resultados
+### Usos del suelo (SIGPAC 2026)
 
-| Uso del suelo | Superficie (ha) | % del término | NDVIponderado | Desv.típica | Recintos |
+| Uso del suelo | Superficie (ha) | % del término |
 |---|---:|---:|---:|---:|---:|
-| Tierra arable e invernaderos | 20.958 | 55,3 % |  0,416 | 0,24 | 4638 |
-| Olivar (con o sin otros cultivos) | 13.634 | 36,0 % |  0,426 | 0,12 | 3634 | 
-| No agrario (caminos, zonas urbanas, improductivo) | 2.039 | 5,4 % |0,314 |  0,13 | 584 |
-| Elementos naturales o paisajísticos | 733 | 1,9 % | 0,531 | 0,15 | 123 |
-| Frutales, viñedos y otros cultivos | 508 | 1,3 % | 0,595 | 0,15 | 237 | 
-| **Total (recintos SIGPAC)** | **37.872** | **100 %** | | | |
+| Tierra arable e invernaderos | 20.958 | 55,3 % |  
+| Olivar (con o sin otros cultivos) | 13.634 | 36,0 % |  
+| No agrario (caminos, zonas urbanas, improductivo) | 2.039 | 5,4 % |
+| Elementos naturales o paisajísticos | 733 | 1,9 % | 
+| Frutales, viñedos y otros cultivos | 508 | 1,3 % |
+| **Total (recintos SIGPAC)** | **37.872** | **100 %** |
 
 El total de los recintos SIGPAC (37.872 ha) difiere menos de un 0,1 % de la superficie del término municipal según DERA (37.904 ha).
 
 - Tierra arable y olivar suman cerca del **91 %** del término municipal de Marchena.
 - Marchena supone en torno al **7 %** de la superficie de la comarca agraria de La Campiña.
+
+### NDVI de primavera por grupo de uso (Sentinel‑2, 5 de abril de 2026)
+
+| Uso del suelo | NDVI ponderado | Desv. típica | Recintos |
+|---|---:|---:|---:|
+| Tierra arable e invernaderos | 0,416 | 0,24 | 4.638 |
+| Olivar (con o sin otros cultivos) | 0,426 | 0,12 | 3.634 |
+| No agrario (caminos, zonas urbanas, improductivo) | 0,314 | 0,13 | 584 |
+| Elementos naturales o paisajísticos | 0,595 | 0,15 | 237 |
+| Frutales, viñedos y otros cultivos | 0,531 | 0,15 | 123 |
+
+NDVI medio de cada grupo ponderado por la superficie de los recintos. Desviación típica entre recintos, sin ponderar. Solo se incluyen los recintos de al menos 0,5 ha con píxeles de NDVI.
 
 El **NDVI medio** de Tierra arables es parecido al de olivar entorno al 0,42. Sin embargo, la tierra arable presenta una mayor dispersión, esto es debido a que a principios de abril todavía hay cultivos que se encuentran sin cultivar, mientras que otros floren los primeros cereales. El cultivo del olivo tiene una menor dispersión porque se mantiene homogéneo (hoja perenne) todo el año sin dejar la floración de o tras especies en sus proximidades.
 
@@ -110,6 +123,7 @@ Para abrir el proyecto de QGIS, descarga los datos según [`README_datos.md`](RE
 ## Herramientas
 
 - QGIS 3.44 LTR
+- Copernicus Browser
 
 ## Autor
 
