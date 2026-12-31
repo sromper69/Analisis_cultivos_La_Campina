@@ -3,7 +3,7 @@
 Proyecto de análisis territorial de los usos del suelo agrario en la comarca agraria de **La Campiña** (Sevilla), con datos abiertos y software libre (QGIS). Esta primera fase se centra en el término municipal de **Marchena**.
 
 ![Mapa de usos del suelo de Marchena](salidas/Usos_del_suelo_Marchena_2026.png)
-
+![Ndvi primavera](salidas/ndvi_marchena_primavera.png)
 ---
 
 ## Objetivo
