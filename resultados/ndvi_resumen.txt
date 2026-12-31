@@ -1,0 +1,7 @@
+
+                                   ndvi_pond  ;  stddev    ; count
+Tierra arable e Invernaderos)           0,41619635550170164      ;      0,2410338842377321      ; 4638
+Olivar (con/sin otros cultivos)         0,42561965313119143      ;      0,12361592600520865      ;3634
+No agrario                           0,3142881895840721          ;      0,131693194339908      ; 584
+Frutales, viñedos y otros cultivos     0,5314347894001401        ;        0,15439903734534094    ; 123
+Elementos naturales o paisajísticos     0,5949905946590501        ;        0,15206733966165853    ; 237
