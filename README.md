@@ -86,12 +86,15 @@ Las tablas completas están en la carpeta [`resultados/`](resultados/): `estadis
 ├── campina.qgz
 ├── salidas/
 │   ├── Usos_del_suelo_Marchena_2026.png
-│   └── Usos_del_suelo_Marchena_2026.pdf
+│   ├── Usos_del_suelo_Marchena_2026.pdf
+|   ├── ndvi_marchena_primavera.png
+|   └── ndvi_marchena_primavera.pdf
 └── resultados/
     ├── estadisticas_usos_del_suelo_marchena.csv
     ├── comarcas_agrarias.csv
     ├── resumen_marchena.txt
     ├── clasificacion_suelos.txt
+    ├── ndvi_por_grupo.csv
     └── ndvi_resumen.txt
 ```
 
