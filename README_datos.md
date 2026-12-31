@@ -25,6 +25,8 @@ Los datos originales no se incluyen en el repositorio. Para reproducir el proyec
 - **Servicio WMS:** `https://www.ign.es/wms-inspire/pnoa-ma` (el proyecto la carga directamente, no hace falta descargarla).
 - **Licencia:** CC BY 4.0.
 
+## 4. NDVI: 
+- **Fuente**: Sentinel‑2 L2A, bandas B04 (rojo) y B08 (infrarrojo cercano), fecha 5 de abril de 2026, descargadas del Copernicus Browser, con unos 18 m de píxel por el límite de descarga. Fue necesario pasar todas las capas al sistema de referencia del proyecto así como realizar correcciones geométricas de los recintos. 
 
 ## Sistema de referencia
 
