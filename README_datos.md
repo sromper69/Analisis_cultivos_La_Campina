@@ -28,6 +28,11 @@ Los datos originales no se incluyen en el repositorio. Para reproducir el proyec
 ## 4. NDVI: 
 - **Fuente**: Sentinel‑2 L2A, bandas B04 (rojo) y B08 (infrarrojo cercano), fecha 5 de abril de 2026, descargadas del Copernicus Browser, con unos 18 m de píxel por el límite de descarga. Fue necesario pasar todas las capas al sistema de referencia del proyecto así como realizar correcciones geométricas de los recintos. 
 
+-Crear una cuenta gratuita en https://dataspace.copernicus.eu.
+-En el Copernicus Browser, buscar Sentinel‑2 L2A del 5/4/2026 con todo el término de Marchena en pantalla.
+-Download image → Analytical: formato TIFF (32-bit float), resolución High, sistema UTM, capas Raw B04 y B08.
+-Guardar las bandas en la carpeta Browser_images/ junto a campina.qgz.
+
 ## Sistema de referencia
 
 Todas las capas se trabajan en **ETRS89 / UTM zona 30N (EPSG:25830)**.
